@@ -1,0 +1,195 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+    color: #222;
+}
+
+.app {
+    max-width: 600px;
+    margin: auto;
+    min-height: 100vh;
+    background: #f2f4f7;
+}
+
+header {
+    background: #1f4e79;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    background: white;
+    color: #1f4e79;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+    font-size: 18px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 21px;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+main {
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+
+    border: 1px solid #ccc;
+    border-radius: 9px;
+
+    font-size: 16px;
+}
+
+.input-unit {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.input-unit input {
+    flex: 1;
+}
+
+.input-unit span {
+    min-width: 45px;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #1f4e79;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 5px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+button.reset {
+    background: #777;
+    margin-top: 10px;
+}
+
+.result {
+    display: block;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 13px 0;
+
+    border-bottom: 1px solid #eee;
+}
+
+.main-result {
+    margin-top: 20px;
+    padding: 20px;
+
+    text-align: center;
+
+    background: #eef5fb;
+    border-radius: 12px;
+}
+
+.main-result span {
+    display: block;
+    font-size: 14px;
+}
+
+.main-result strong {
+    display: block;
+
+    font-size: 40px;
+
+    margin-top: 10px;
+
+    color: #1f4e79;
+}
+
+.main-result small {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.secondary-result {
+    text-align: center;
+    padding: 15px;
+
+    font-size: 18px;
+}
+
+.secondary-result strong {
+    font-size: 24px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+
+    font-size: 11px;
+    color: #777;
+}

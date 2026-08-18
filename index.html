@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SBB Concrete Test</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+            <div class="logo">SBB</div>
+
+            <div>
+                <h1>SBB Concrete Test</h1>
+                <p>Laboratorium Struktur & Bahan Bangunan</p>
+            </div>
+        </header>
+
+
+        <main>
+
+            <section class="card">
+
+                <h2>🧱 Pengujian Desak Beton</h2>
+
+                <div class="form-group">
+                    <label>No. Benda Uji</label>
+                    <input 
+                        type="text" 
+                        id="sampleNumber"
+                        placeholder="Contoh: B-01">
+                </div>
+
+
+                <div class="form-group">
+                    <label>Umur Beton</label>
+
+                    <div class="input-unit">
+                        <input 
+                            type="number"
+                            id="age"
+                            value="28"
+                            min="1">
+
+                        <span>hari</span>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Diameter Silinder</label>
+
+                    <div class="input-unit">
+                        <input 
+                            type="number"
+                            id="diameter"
+                            value="150"
+                            step="0.1"
+                            min="1">
+
+                        <span>mm</span>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Tinggi Silinder</label>
+
+                    <div class="input-unit">
+                        <input 
+                            type="number"
+                            id="height"
+                            value="300"
+                            step="0.1"
+                            min="1">
+
+                        <span>mm</span>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label>Beban Maksimum</label>
+
+                    <div class="input-unit">
+                        <input 
+                            type="number"
+                            id="load"
+                            placeholder="Masukkan beban">
+
+                        <span>kN</span>
+                    </div>
+                </div>
+
+
+                <button onclick="calculate()">
+                    HITUNG HASIL
+                </button>
+
+                <button 
+                    class="reset"
+                    onclick="resetForm()">
+
+                    RESET
+                </button>
+
+            </section>
+
+
+            <section 
+                class="card result"
+                id="result">
+
+                <h2>📊 Hasil Pengujian</h2>
+
+                <div class="result-item">
+                    <span>Luas Penampang</span>
+                    <strong id="areaResult">-</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Beban Maksimum</span>
+                    <strong id="loadResult">-</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Beban Maksimum</span>
+                    <strong id="kgfResult">-</strong>
+                </div>
+
+
+                <div class="main-result">
+
+                    <span>Kuat Tekan Beton</span>
+
+                    <strong id="mpaResult">
+                        -
+                    </strong>
+
+                    <small>MPa</small>
+
+                </div>
+
+
+                <div class="secondary-result">
+
+                    <strong id="kgfCmResult">
+                        -
+                    </strong>
+
+                    <span>kgf/cm²</span>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <footer>
+            SBB Concrete Test • Laboratorium Struktur & Bahan Bangunan
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
